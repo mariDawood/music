@@ -1,0 +1,39 @@
+{
+  "songs": [
+    {
+      "file": "Dushela.mp3",
+      "title": "Dushela",
+      "artist": "Ramsen Sheeno",
+      "lyrics": "Dushela.lyrics.txt",
+      "durationMs": 176890
+    },
+    {
+      "file": "Idyoom Lailan Bet Awer.mp3",
+      "title": "Idyoom Lailan Bet Awer",
+      "artist": "Linda George",
+      "lyrics": "Idyoom Lailan Bet Awer.lyrics.txt",
+      "durationMs": 294488
+    },
+    {
+      "file": "Kela Aziztee.mp3",
+      "title": "Kela Aziztee",
+      "artist": "Ramsen Sheeno",
+      "lyrics": "Kela Aziztee.lyrics.txt",
+      "durationMs": 157849
+    },
+    {
+      "file": "Malek Khoshaba.mp3",
+      "title": "Malek Khoshaba",
+      "artist": "Johnny Talia",
+      "lyrics": "Malek Khoshaba.lyrics.txt",
+      "durationMs": 281983
+    },
+    {
+      "file": "Reqtha Dim Dimma.mp3",
+      "title": "Reqtha Dim Dimma",
+      "artist": "Sonia Odisho",
+      "lyrics": "Reqtha Dim Dimma.lyrics.txt",
+      "durationMs": 327332
+    }
+  ]
+}
